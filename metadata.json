@@ -1,0 +1,9 @@
+{
+  "name": "Traveller - AI Travel Map",
+  "description": "A personal travel memory map that uses Gemini AI to summarize trips, organize photos, and provide semantic search for your travel history.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
